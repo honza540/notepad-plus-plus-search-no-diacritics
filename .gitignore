@@ -1,0 +1,13 @@
+.idea/
+.vs/
+.tools/
+.source-import/
+build*/
+dist/
+*.user
+*.pdb
+*.ilk
+*.ini
+*.zip
+*.log
+Testing/
