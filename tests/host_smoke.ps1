@@ -14,7 +14,7 @@ New-Item -ItemType File -Force (Join-Path $hostDirectory 'doLocalConf.xml') | Ou
 $plugins = Join-Path $hostDirectory 'plugins\SearchNoDiacritics'
 New-Item -ItemType Directory -Force $plugins | Out-Null
 Copy-Item -LiteralPath $Dll -Destination (Join-Path $plugins 'SearchNoDiacritics.dll') -Force
-$process = Start-Process -FilePath (Join-Path $hostDirectory 'notepad++.exe') -ArgumentList '-multiInst','-nosession','-noUpdater' -WindowStyle Hidden -PassThru
+$process = Start-Process -FilePath (Join-Path $hostDirectory 'notepad++.exe') -ArgumentList '-multiInst','-nosession' -WindowStyle Hidden -PassThru
 try {
     $loaded = $false
     for ($i = 0; $i -lt 40; ++$i) {
